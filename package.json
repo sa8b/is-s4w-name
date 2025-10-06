@@ -1,0 +1,20 @@
+{
+  "name": "is-s4w-name",
+  "version": "1.0.0",
+  "description": "s4w match name",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sa8b/is-s4w-name.git"
+  },
+  "keywords": [],
+  "author": "s4w",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sa8b/is-s4w-name/issues"
+  },
+  "homepage": "https://github.com/sa8b/is-s4w-name#readme"
+}
